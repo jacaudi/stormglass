@@ -14,7 +14,7 @@ COPY web/ ./
 RUN npm run build
 
 # --- Builder stage: compile the Go binary, embedding the built UI ----------
-FROM golang:1.27-alpine@sha256:f92b6ef800e499660581efdabdf25d9d817a9d124eaf900924f0504e7e27e12d AS builder
+FROM golang:1.27-alpine@sha256:116c17d8c68fa18fe4d06e6701246279c4640780f2b45d91282fa33b3bc8e3b1 AS builder
 
 ARG VERSION=dev
 
