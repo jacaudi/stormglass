@@ -1,6 +1,6 @@
 fastapi==0.143.3
 uvicorn[standard]==0.54.0
-arm-pyart==2.3.0
+arm-pyart==2.4.2
 boto3==1.43.114
 geojsoncontour==0.5.1
 matplotlib==3.11.2
